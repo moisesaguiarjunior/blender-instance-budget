@@ -1,0 +1,61 @@
+{
+  "blender": "5.3.0",
+  "distinct_evaluated_meshes": 15684,
+  "generated_occurrences": 8115505,
+  "largest_contributors": [
+    {
+      "copies": 18251,
+      "triangles_each": 39483,
+      "triangles_total": 720604233
+    },
+    {
+      "copies": 17735,
+      "triangles_each": 39483,
+      "triangles_total": 700231005
+    },
+    {
+      "copies": 17655,
+      "triangles_each": 39483,
+      "triangles_total": 697072365
+    },
+    {
+      "copies": 17593,
+      "triangles_each": 39483,
+      "triangles_total": 694624419
+    },
+    {
+      "copies": 18210,
+      "triangles_each": 25006,
+      "triangles_total": 455359260
+    },
+    {
+      "copies": 18100,
+      "triangles_each": 25006,
+      "triangles_total": 452608600
+    },
+    {
+      "copies": 17056,
+      "triangles_each": 25006,
+      "triangles_total": 426502336
+    },
+    {
+      "copies": 1098864,
+      "triangles_each": 154,
+      "triangles_total": 169225056
+    },
+    {
+      "copies": 954357,
+      "triangles_each": 154,
+      "triangles_total": 146970978
+    },
+    {
+      "copies": 908466,
+      "triangles_each": 154,
+      "triangles_total": 139903764
+    }
+  ],
+  "mesh_occurrences": 8139308,
+  "mode": "VIEWPORT",
+  "triangles_across_occurrences": 5415145372,
+  "triangles_once_per_mesh": 24975116
+}
